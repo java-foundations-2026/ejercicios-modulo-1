@@ -12,9 +12,7 @@ public class Actividad08Test {
 
     @Test
     void pruebaSalidaEsperada() throws Exception {
-        assertEquals("Java
-Foundations
-Oracle", ejecutarMain().trim());
+        assertEquals("Java Foundations Oracle", ejecutarMain().trim());
     }
 
     private String ejecutarMain() throws Exception {

@@ -12,8 +12,8 @@ public class Actividad07Test {
 
     @Test
     void pruebaSalidaEsperada() throws Exception {
-        assertEquals("Hola
-Adiós", ejecutarMain().trim());
+        assertEquals("Hola",
+"Adiós", ejecutarMain().trim());
     }
 
     private String ejecutarMain() throws Exception {
