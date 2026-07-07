@@ -12,8 +12,9 @@ public class Actividad20Test {
 
     @Test
     void pruebaSalidaEsperada() throws Exception {
-        assertEquals("Nombre: Laura
-Edad: 22", ejecutarMain().trim());
+        assertEquals("""
+                Nombre: Laura
+                Edad: 22""", ejecutarMain().trim());
     }
 
     private String ejecutarMain() throws Exception {

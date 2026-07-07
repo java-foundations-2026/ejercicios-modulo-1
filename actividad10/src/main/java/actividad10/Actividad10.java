@@ -4,6 +4,6 @@ public class Actividad10 {
         // TODO: imprime Hola, una línea en blanco y Mundo
     	System.out.println("Hola");
     	System.out.println("");
-    	System.out.println("Adiós");
+    	System.out.println("Mundo");
     }
 }
