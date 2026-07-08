@@ -12,9 +12,7 @@ public class Actividad09Test {
 
     @Test
     void pruebaSalidaEsperada() throws Exception {
-        assertEquals("1
-2
-3", ejecutarMain().trim());
+        assertEquals("1 2 3", ejecutarMain().trim());
     }
 
     private String ejecutarMain() throws Exception {
