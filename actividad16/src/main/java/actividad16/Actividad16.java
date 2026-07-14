@@ -2,8 +2,10 @@ package actividad16;
 public class Actividad16 {
     public static void main(String[] args) {
         // TODO: añade un comentario sobre la siguiente línea
+    	//Hola
         System.out.println("Hola");
         // TODO: añade otro comentario sobre la siguiente línea
+        //Adios
         System.out.println("Adiós");
     }
 }
